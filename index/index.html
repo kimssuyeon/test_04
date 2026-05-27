@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gong cha Bingsu</title>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/gsap.min.js"></script>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      overflow: hidden;
+      background: #fff;
+    }
+
+    .visual {
+      width: 1920px;
+      height: 1080px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .bg-img {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 1920px;
+      height: 1080px;
+      object-fit: cover;
+      z-index: 1;
+    }
+
+    .title-wrap {
+      position: absolute;
+      left: 115px;
+      top: 235px;
+      z-index: 2;
+    }
+
+    .title {
+      display: block;
+      opacity: 0;
+    }
+
+    .title1 {
+      width: 520px;
+      margin-left: 40px;
+    }
+
+    .title2 {
+      width: 610px;
+      margin-bottom: 5px;
+      margin-top: -20px;
+    }
+
+    .title3 {
+      width: 520px;
+      margin-left: 50px;
+      margin-top: -25px;
+    }
+  </style>
+</head>
+
+<body>
+  <section class="visual">
+    <img src="img/bg img.png" alt="공차 빙수 배경" class="bg-img" />
+
+    <div class="title-wrap">
+      <img src="img/title1.png" alt="시원 쫀득 듬뿍" class="title title1" />
+      <img src="img/title2.png" alt="공차 빙수가" class="title title2" />
+      <img src="img/title3.png" alt="돌아왔다" class="title title3" />
+    </div>
+  </section>
+
+  <script>
+    gsap.to(".title1", {
+      opacity: 1,
+      y: 0,
+      duration: 0.8,
+      delay: 0.4,
+      ease: "power2.out"
+    });
+
+    gsap.to(".title2", {
+      opacity: 1,
+      y: 0,
+      duration: 0.8,
+      delay: 1.1,
+      ease: "power2.out"
+    });
+
+    gsap.to(".title3", {
+      opacity: 1,
+      y: 0,
+      duration: 0.8,
+      delay: 1.8,
+      ease: "power2.out"
+    });
+  </script>
+</body>
+</html>
